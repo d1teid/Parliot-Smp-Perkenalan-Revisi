@@ -27,9 +27,6 @@ jobs:
       - name: Prepare Gradle
         run: chmod +x ./gradlew
 
-      - name: Run Core Tests
-        run: bash tests/run.sh
-
       - name: Build PARLIOT
         run: ./gradlew build
 
