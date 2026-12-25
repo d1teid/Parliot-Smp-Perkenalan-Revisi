@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "parliot",
+  "version": "${version}",
+  "name": "PARLIOT SMP - Grand Colosseum Introduction",
+  "description": "Cinematic member introduction in a Roman colosseum.",
+  "environment": "*",
+  "entrypoints": { "main": ["id.parliot.fabric.ParliotMod"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

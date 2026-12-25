@@ -1,0 +1,13 @@
+name: ParliotSMP
+version: 1.0.0
+main: id.parliot.paper.ParliotPlugin
+api-version: '26.3'
+description: PARLIOT SMP - Grand Colosseum Introduction
+commands:
+  parliot:
+    description: Grand Colosseum Introduction
+    usage: /parliot perkenalan|list|add|remove|stop|info|edit
+permissions:
+  parliot.admin:
+    description: Start, stop and edit the introduction
+    default: op
